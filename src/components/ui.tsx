@@ -424,10 +424,10 @@ export function Drip({
 export function Logo({ className, variant = "dark" }: { className?: string; variant?: "dark" | "light" }) {
   return (
     <Image
-      src="/brand/logo-wordmark.png"
+      src="/brand/logo.png"
       alt="Crème de la Crème — Artisan Gelato"
-      width={1456}
-      height={295}
+      width={1452}
+      height={282}
       priority
       className={cn("h-9 w-auto md:h-10", variant === "light" && "brightness-0 invert", className)}
     />

@@ -76,11 +76,11 @@ export function Closer() {
         <div className="mx-auto grid max-w-[1360px] gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Image
-              src="/brand/logo-wordmark.png"
-              alt="Crème de la Crème — Artisan Gelato"
-              width={1456}
-              height={295}
-              className="h-11 w-auto brightness-0 invert"
+              src="/brand/logo.png"
+              alt="Crème de la Crème — Artisan Gelato · Authentic Italian"
+              width={1452}
+              height={282}
+              className="h-12 w-auto brightness-0 invert md:h-14"
             />
             <p className="mt-5 max-w-xs text-[15px] leading-relaxed text-cream-100/62">
               Hand-made Italian gelato and sorbetto, produced in Ilinden, Skopje — for retail, HORECA

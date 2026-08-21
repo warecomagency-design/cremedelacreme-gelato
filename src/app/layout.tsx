@@ -63,7 +63,7 @@ const jsonLd = {
   alternateName: site.legal,
   description,
   image: "https://cremedelacreme-gelato.vercel.app/photos/cover.jpg",
-  logo: "https://cremedelacreme-gelato.vercel.app/brand/logo-wordmark.png",
+  logo: "https://cremedelacreme-gelato.vercel.app/brand/logo.png",
   telephone: site.phone,
   email: site.email,
   servesCuisine: "Gelato",

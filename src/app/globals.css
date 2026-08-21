@@ -115,3 +115,21 @@ h1,h2,h3,h4,.font-display { font-family: var(--font-display); font-weight: 900; 
 ::-webkit-scrollbar { width: 11px; height: 11px; }
 ::-webkit-scrollbar-track { background: var(--color-cream-200); }
 ::-webkit-scrollbar-thumb { background: var(--color-crimson); border-radius: 99px; border: 3px solid var(--color-cream-200); }
+
+/* ---------- spoon cursor ---------- */
+@media (pointer: fine) {
+  html.spoon-cursor,
+  html.spoon-cursor body,
+  html.spoon-cursor a,
+  html.spoon-cursor button,
+  html.spoon-cursor select,
+  html.spoon-cursor [role="button"],
+  html.spoon-cursor summary {
+    cursor: none;
+  }
+  /* keep a usable caret where people actually type */
+  html.spoon-cursor input,
+  html.spoon-cursor textarea {
+    cursor: text;
+  }
+}

@@ -57,24 +57,19 @@ export function Navbar() {
               : "shadow-[0_6px_22px_-16px_rgba(54,44,39,.3)]"
           )}
         >
-          <a href="#top" className="group flex shrink-0 items-center gap-2.5 pl-1.5" aria-label={site.name}>
-            <span className="grid size-10 shrink-0 place-items-center overflow-hidden rounded-full bg-crimson shadow-[0_6px_16px_-8px_rgba(200,69,94,.9)] transition-transform duration-500 group-hover:rotate-12 md:size-11">
-              <Image
-                src="/brand/icon-light.png"
-                alt=""
-                width={150}
-                height={168}
-                className="h-[62%] w-auto brightness-0 invert"
-              />
-            </span>
-            <span className="hidden flex-col leading-none sm:flex">
-              <span className="font-display text-[20px] font-black tracking-[-0.03em] text-ink md:text-[22px]">
-                Crème de la Crème
-              </span>
-              <span className="mt-0.5 text-[9.5px] font-bold uppercase tracking-[0.22em] text-ink-400">
-                Artisan Gelato
-              </span>
-            </span>
+          <a
+            href="#top"
+            className="group flex shrink-0 items-center pl-2 transition-transform duration-500 hover:scale-[1.03]"
+            aria-label={site.name}
+          >
+            <Image
+              src="/brand/logo.png"
+              alt="Crème de la Crème — Artisan Gelato · Authentic Italian"
+              width={1452}
+              height={282}
+              priority
+              className="h-9 w-auto md:h-12"
+            />
           </a>
 
           <ul className="mx-auto hidden items-center gap-1 lg:flex">
@@ -144,11 +139,11 @@ export function Navbar() {
             >
               <div className="flex items-center justify-between">
                 <Image
-                  src="/brand/logo-wordmark.png"
-                  alt="Crème de la Crème"
-                  width={1456}
-                  height={295}
-                  className="h-8 w-auto"
+                  src="/brand/logo.png"
+                  alt="Crème de la Crème — Artisan Gelato"
+                  width={1452}
+                  height={282}
+                  className="h-9 w-auto"
                 />
                 <button
                   onClick={() => setMenu(false)}
